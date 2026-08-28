@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SI CERIA P2P 2026 — Input Data</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">SI CERIA P2P<small>Input Data · 2026</small></div>
+    <nav class="tabs">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="input.html" class="active">Input Data</a>
+    </nav>
+    <div class="userbar">
+      <span id="petugas-email"></span>
+      <button onclick="doLogout()">Keluar</button>
+    </div>
+  </div>
+
+  <main>
+    <div class="ledger-head">
+      <h1>Input Capaian Bulanan</h1>
+      <span class="tahun">Tahun 2026</span>
+    </div>
+
+    <div class="card" style="margin-bottom:20px;">
+      <label for="bulan-pick">Bulan</label>
+      <select id="bulan-pick"></select>
+    </div>
+
+    <div class="program-grid" id="program-grid"></div>
+
+    <div class="card" id="form-area" style="display:none;">
+      <h3 id="form-title" style="font-family:var(--serif); margin-top:0;"></h3>
+      <div id="indikator-list"></div>
+      <div class="save-bar">
+        <span class="status" id="status-msg"></span>
+        <button class="solid" id="btn-save">Simpan Data Bulan Ini</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">SI CERIA P2P — Sistem Informasi Capaian Program P2P · 2026</footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/auth.js"></script>
+  <script src="assets/input.js"></script>
+</body>
+</html>

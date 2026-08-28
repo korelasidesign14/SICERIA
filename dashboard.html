@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SI CERIA P2P 2026 — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">SI CERIA P2P<small>Dashboard · 2026</small></div>
+    <nav class="tabs">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="input.html">Input Data</a>
+    </nav>
+    <div class="userbar">
+      <span id="petugas-email"></span>
+      <button onclick="doLogout()">Keluar</button>
+    </div>
+  </div>
+
+  <main>
+    <div class="ledger-head">
+      <h1>Capaian Program P2P</h1>
+      <span class="tahun">Tahun 2026</span>
+    </div>
+
+    <div class="kpi-strip" id="kpi-strip"></div>
+
+    <div id="chart-container"></div>
+  </main>
+
+  <footer class="foot">SI CERIA P2P — Sistem Informasi Capaian Program P2P · 2026</footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/auth.js"></script>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
